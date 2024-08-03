@@ -24,7 +24,7 @@
 `
       - [x] Logout Function: `Implement a logout function to clear the JWT and redirect users to the login page.
 `
-      - [x] Host Frontend: Deploy your React app (built with React-Bootstrap) on Netlify or another hosting service.
+      - [x] Host Frontend: `Deploy your React app (built with React-Bootstrap) on Netlify or another hosting service.`
       - [x] Prerequisites:
  `Basic knowledge of Node.js, Express, and React.
 `
